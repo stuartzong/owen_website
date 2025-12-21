@@ -271,6 +271,37 @@ body {
 }
 
 /* Food Section */
+.dogs-section {
+    background: linear-gradient(135deg, #ffeaa7 0%, #fdcb6e 100%);
+}
+
+.dogs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 3rem;
+    justify-items: center;
+}
+
+.dog-photo {
+    background: white;
+    padding: 1rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease;
+}
+
+.dog-photo:hover {
+    transform: scale(1.05) rotate(2deg);
+}
+
+.dog-photo img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    border-radius: 15px;
+}
+
+/* Food Section */
 .food-section {
     background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
 }
